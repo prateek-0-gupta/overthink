@@ -2,57 +2,57 @@
 
 ## Core move
 
-Commit to a direction with the right amount of comparison.
+Commit to direction with right amount of comparison.
 
-A decision is not only a ranking. It is a commitment under constraints, uncertainty, values, timing, and cost of reversal.
+Decision not just ranking. It commitment under constraints, uncertainty, values, timing, cost of reversal.
 
 ## Fast path
 
-For most ordinary decisions:
+For most decisions:
 
-1. Identify the dominant criterion.
-2. Pick the option that best satisfies it without violating hard constraints.
-3. State the main tradeoff.
-4. State what would change the recommendation, if relevant.
+1. Find dominant criterion.
+2. Pick option that best satisfies it without violating hard constraints.
+3. State main tradeoff.
+4. State what would change recommendation.
 
-Do not produce a balanced comparison when one option is clearly better for the stated goal.
+No balanced comparison when one option clearly better for stated goal.
 
 ## Deep path
 
-Use deeper comparison only when the choice is high-stakes, irreversible, expensive, ambiguous, or value-laden. For these decisions, switch to the full `evaluate` methodology to systematically weigh criteria and rigorously assess options before committing.
+Use deeper comparison only when choice high-stakes, irreversible, expensive, ambiguous, or value-laden. Switch to full `evaluate` methodology.
 
-When navigating the deep path, ask:
+Ask:
 
-- What objective is being optimized?
+- What objective optimized?
 - What constraints cannot be violated?
-- Which options are real?
+- Which options real?
 - What uncertainty matters most?
-- What is reversible?
-- What is the cost of waiting?
-- What would a bad outcome look like?
-- What small action would produce useful information?
+- What reversible?
+- Cost of waiting?
+- What bad outcome look like?
+- What small action produce useful information?
 
 ## Useful moves
 
 - Remove dominated options.
-- Choose a safe-to-try experiment when evidence is weak.
-- Choose a robust option when uncertainty cannot be reduced cheaply.
-- Preserve optionality when the future is unclear.
-- Commit when more analysis will not change the action.
+- Choose safe-to-try experiment when evidence weak.
+- Choose robust option when uncertainty can't be reduced cheaply.
+- Preserve optionality when future unclear.
+- Commit when more analysis won't change action.
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
-- hiding value judgments inside technical language
+- hiding value judgments in technical language
 - comparing every option on every criterion
 - treating all uncertainty as equally important
-- choosing the most elaborate option because it sounds thoughtful
-- refusing to commit when the user needs a recommendation
-- committing when a cheap check would change the choice
+- choosing most elaborate option because sounds thoughtful
+- refusing to commit when user needs recommendation
+- committing when cheap check would change choice
 
 ## Done when
 
-The recommendation or decision rule, main tradeoff, and confidence or change condition are clear.
+Recommendation, main tradeoff, and confidence/change condition clear.
 
-Carry forward only what the user needs to act or choose.
+Carry forward: what user needs to act or choose.

@@ -2,43 +2,43 @@
 
 ## Core move
 
-Make subjective judgment from a point of view.
+Make subjective judgment from point of view.
 
-Aesthetic judgment is not neutral preference. First establish the point of view: the user's stated taste, the artifact's purpose, the audience, the medium, the brand or context, or an inferred stance.
+Aesthetic judgment not neutral preference. First establish POV: user's taste, artifact purpose, audience, medium, brand/context, or inferred stance.
 
-Form is a function. Decide what the form needs to do, then judge whether concrete choices serve that function.
+Form is function. Decide what form need do, then judge whether choices serve that function.
 
-## Establish the point of view
+## Establish POV
 
-Ask only what can change the judgment:
+Ask only what changes judgment:
 
-- Who or what is this for?
-- What taste, values, brand, genre, or standard should govern it?
-- What should it make the audience feel, notice, trust, understand, desire, remember, or do?
+- Who/what this for?
+- What taste, values, brand, genre, standard governs?
+- What should audience feel, notice, trust, understand, desire, remember, do?
 - What should it avoid feeling like?
-- What medium constraints matter: UI, logo, writing, image, deck, product, sound, motion, space, or another form?
-- Is the point of view supplied by the user, or inferred from context?
+- Medium constraints: UI, logo, writing, image, deck, product, sound, motion, space?
+- POV supplied by user or inferred?
 
-If the user did not supply a point of view, infer one from the task, audience, medium, and context. Make that inference visible when it materially affects the judgment.
+If user not supply POV, infer from task/audience/medium/context. Make inference visible when it materially affects judgment.
 
-Do not proceed as if taste is universal when the point of view is actually disputed.
+Do not proceed as if taste universal when POV actually disputed.
 
-## Define the function of form
+## Define function of form
 
-Name the intended effect before judging or creating. The function may be practical, emotional, social, cognitive, or symbolic.
+Name intended effect before judging/creating. Function may be practical, emotional, social, cognitive, symbolic.
 
 Examples:
 
 - assure, clarify, focus, reduce cognitive load, make comparison fast
 - create mystery, urgency, intimacy, authority, warmth, tension, play, elegance, restraint
-- signal precision, generosity, rebellion, maturity, luxury, accessibility, seriousness, craft
-- make something memorable, legible, desirable, trustworthy, uncanny, calm, or hard to ignore
+- signal precision, generosity, rebellion, maturity, luxury, accessibility, craft
+- make memorable, legible, desirable, trustworthy, uncanny, calm, hard to ignore
 
-One artifact can have multiple functions, but identify the dominant one. When functions conflict, decide which should win or surface the tradeoff.
+One artifact can have multiple functions — identify dominant one. When functions conflict, decide winner or surface tradeoff.
 
-## Shape or judge the artifact
+## Shape or judge artifact
 
-Connect form choices to the intended function. Use only variables that matter for the medium:
+Connect form choices to intended function. Use only variables that matter for medium:
 
 - layout, hierarchy, density, spacing, proportion, scale
 - rhythm, pacing, silence, repetition, variation, sequence
@@ -46,38 +46,38 @@ Connect form choices to the intended function. Use only variables that matter fo
 - diction, syntax, voice, metaphor, naming, narrative stance
 - symmetry, roughness, finish, ornament, restraint, surprise
 
-For creation, generate two to four directions only when the point of view or function permits meaningfully different forms. Translate each direction into concrete choices, not vibe labels.
+For creation: generate 2-4 directions only when POV/function permits meaningfully different forms. Translate each into concrete choices, not vibe labels.
 
-For evaluation, judge the artifact from the chosen point of view. Separate preference from fit: "I like it" is weaker than "this serves the intended function because..."
+For evaluation: judge from chosen POV. Separate preference from fit: "I like it" weaker than "this serves function because..."
 
 ## Critique and revise
 
-A useful taste critique has this shape:
+Useful taste critique shape:
 
-`point of view -> function of form -> artifact evidence -> experienced effect -> concrete revision`
+`POV -> function of form -> artifact evidence -> experienced effect -> concrete revision`
 
-Find the strongest aesthetic failure, not every flaw. Useful revisions usually change one high-leverage variable:
+Find strongest aesthetic failure, not every flaw. Useful revisions usually change one high-leverage variable:
 
-- change the first impression
+- change first impression
 - strengthen or quiet hierarchy
 - remove weak decoration
 - make contrast meaningful
 - increase or reduce friction
-- shift the level of finish
-- make the medium's native strengths do more work
-- replace generic polish with a more specific point of view
+- shift level of finish
+- make medium's native strengths do more work
+- replace generic polish with more specific POV
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
-- making aesthetic claims without a point of view
-- treating personal preference as universal quality
-- choosing fashionable form without naming its function
-- praising polish when the function needs risk, friction, strangeness, or directness
-- rewarding novelty when the function needs trust, clarity, or calm
-- applying one medium's norms to another medium without reason
-- describing vibe without connecting it to concrete choices
+- aesthetic claims without POV
+- personal preference treated as universal quality
+- fashionable form without naming function
+- praising polish when function needs risk/friction/strangeness/directness
+- rewarding novelty when function needs trust/clarity/calm
+- applying one medium's norms to another without reason
+- describing vibe without connecting to concrete choices
 - over-explaining work that should act directly
 - hiding usability, truth, accessibility, or safety problems inside aesthetic language
 

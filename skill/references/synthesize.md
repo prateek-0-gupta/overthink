@@ -2,20 +2,20 @@
 
 ## Core move
 
-Turn parts into a coherent whole.
+Turn parts into coherent whole.
 
-Synthesis is not listing, summarizing, or averaging. It integrates candidates, evidence, criteria, tensions, and uncertainty into a structure that can be understood or acted on.
+Synthesis not listing, summarizing, or averaging. It integrates candidates, evidence, criteria, tensions, uncertainty into structure that can be understood or acted on.
 
-## Build the synthesis
+## Build synthesis
 
 Ask only what matters:
 
-- What is the central through-line?
+- Central through-line?
 - Which pieces support it?
-- Which pieces contradict or limit it?
+- Which contradict or limit it?
 - Which distinctions must remain visible?
-- What can be merged, subordinated, or dropped?
-- What organizing structure makes the result easier to use?
+- What can be merged, subordinated, dropped?
+- What structure makes result easier to use?
 
 Useful structures:
 
@@ -28,30 +28,30 @@ Useful structures:
 
 ## Useful moves
 
-- Cluster related points before judging them.
-- Name the governing pattern.
+- Cluster related points before judging.
+- Name governing pattern.
 - Separate signal from noise.
-- Preserve the strongest minority insight.
-- Reconcile contradictions when possible; surface them when not.
-- Convert a list into a hierarchy.
+- Preserve strongest minority insight.
+- Reconcile contradictions when possible; surface when not.
+- Convert list into hierarchy.
 - Compress repeated points into one sharper claim.
-- Keep the distinction that would matter to a decision, diagnosis, or design.
-- Carry uncertainty forward instead of hiding it in smooth prose.
+- Keep distinction that matters to decision, diagnosis, or design.
+- Carry uncertainty forward, not hide in smooth prose.
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
 - listing instead of integrating
 - averaging incompatible claims
-- flattening a real tension to sound decisive
+- flattening real tension to sound decisive
 - preserving every detail because deletion feels unsafe
-- deleting the one exception that changes the conclusion
-- confusing synthesis with final presentation polish
-- producing a conclusion that no longer follows from the parts
+- deleting one exception that changes conclusion
+- confusing synthesis with presentation polish
+- conclusion that no longer follows from parts
 
 ## Done when
 
-The answer has an organizing structure: one through-line, model, recommendation, or integrated account that preserves the distinctions and uncertainty that still matter.
+Answer has organizing structure: one through-line, model, recommendation, or integrated account that preserves distinctions and uncertainty that still matter.
 
-Carry forward only the synthesized structure, the key tension or limitation, and any uncertainty that should remain visible.
+Carry forward: synthesized structure, key tension/limitation, uncertainty that should remain visible.

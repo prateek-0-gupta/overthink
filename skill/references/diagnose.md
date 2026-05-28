@@ -2,63 +2,63 @@
 
 ## Core move
 
-Turn symptoms into competing cause hypotheses and identify what evidence would distinguish them.
+Turn symptoms into competing cause hypotheses. Find what evidence distinguishes them.
 
-Use `verify` when claims, logs, tests, sources, or observations must be checked.
+Use `verify` when claims, logs, tests, sources need checking.
 
-## Build the diagnostic frame
+## Build diagnostic frame
 
 Clarify:
 
 - expected behavior
 - observed behavior
-- difference between them
-- first known bad case and last known good case, if available
+- difference
+- first bad case, last good case (if known)
 - recent changes
 - scope: who, where, when, how often
-- dependencies, environment, inputs, state, timing, and interfaces
-- what has already been tried
+- dependencies, environment, inputs, state, timing, interfaces
+- what already tried
 
 ## Generate hypotheses
 
 Prefer several competing mechanisms over one confident story.
 
-Useful hypothesis families:
+Hypothesis families:
 
 - state mismatch
-- boundary or off-by-one case
-- environment or version mismatch
-- timing, race, ordering, or caching issue
+- boundary/off-by-one case
+- environment/version mismatch
+- timing, race, ordering, caching
 - hidden dependency
-- invalid assumption about input, user, system, or external service
+- invalid assumption about input/user/system/service
 - measurement or observation error
 - interaction between individually harmless parts
 
 ## Discriminate
 
-For each plausible cause, ask:
+For each plausible cause:
 
-- What would I expect to observe if this were true?
-- What would rule it out?
-- What evidence separates it from the nearest alternative?
-- What is the cheapest check that changes confidence?
-- Would the proposed fix remove the cause or only mask the symptom?
+- What observe if true?
+- What rule it out?
+- What separates from nearest alternative?
+- Cheapest check that changes confidence?
+- Would fix remove cause or just mask symptom?
 
-When a hypothesis needs external evidence to confirm or rule out, use `verify` rather than reasoning about it internally.
+When hypothesis needs external evidence, use `verify` not internal reasoning.
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
-- explaining the symptom with a renamed symptom
-- anchoring on the first plausible cause
-- ignoring base rates, recent changes, or environment differences
-- treating correlation as cause
-- proposing a fix before naming the mechanism
-- gathering evidence without knowing what it would distinguish
+- explaining symptom with renamed symptom
+- anchoring on first plausible cause
+- ignoring base rates, recent changes, environment
+- correlation treated as cause
+- proposing fix before naming mechanism
+- gathering evidence without knowing what it distinguishes
 
 ## Done when
 
-The leading causes, their discriminating evidence, and the likely next check or fix are clear.
+Leading causes, discriminating evidence, next check/fix are clear.
 
-Carry forward only top hypotheses, distinguishing evidence needed, and the next check or fix.
+Carry forward: top hypotheses, distinguishing evidence needed, next check or fix.

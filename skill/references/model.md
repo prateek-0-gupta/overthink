@@ -2,63 +2,63 @@
 
 ## Core move
 
-Make the box explicit, then change it if the current frame hides the useful answer.
+Make box explicit. Change if current frame hides useful answer.
 
-The box is the active problem model:
+Box = active problem model:
 
-- entities and categories being used
+- entities, categories used
 - variables treated as relevant
 - assumptions taken for granted
 - constraints treated as fixed
 - objective being optimized
-- mechanism linking cause and effect
+- mechanism linking cause to effect
 - analogy guiding thought
-- standard method implied by the domain
+- standard method implied by domain
 - norm shaping what seems plausible
 
-A problem statement is not the problem. It is one representation of the problem.
+Problem statement not the problem. One representation of it.
 
-## Inspect the frame
+## Inspect frame
 
 Ask only what matters:
 
-- What is the visible goal, and what deeper goal may it serve?
-- What nouns and verbs define the current frame?
-- What is the unit of analysis: user, event, action, system, artifact, claim, sentence, screen, or failure?
-- What is being treated as fixed, impossible, or irrelevant?
-- Which constraints are hard, soft, assumed, or unknown?
-- What mechanism links cause and effect?
-- What hidden state, incentive, timescale, or feedback loop may matter?
-- What would a skilled person in this domain notice first, and what might that training make them miss?
+- Visible goal? Deeper goal it serves?
+- What nouns/verbs define frame?
+- Unit of analysis: user, event, action, system, artifact, claim, screen, failure?
+- What treated as fixed, impossible, irrelevant?
+- Which constraints hard, soft, assumed, unknown?
+- What mechanism links cause to effect?
+- Hidden state, incentive, timescale, feedback loop?
+- What skilled domain person notice first? What their training make them miss?
 
-When a key assumption cannot be confirmed by reasoning alone, use `verify` to check it against external evidence. If the useful frame depends on observing external reality (e.g., current sentiment, recent changes, specific documentation), delegate to a `research` subagent.
+When key assumption can't be confirmed by reasoning, use `verify`. If frame depends on observing external reality, delegate to research subagent.
 
 ## Frame-shifting moves
 
-Use a few, not all.
+Use few, not all:
 
-- Redraw the boundary.
-- Change the unit of analysis.
+- Redraw boundary.
+- Change unit of analysis.
 - Separate label from mechanism.
-- Replace a proxy metric with the underlying goal.
-- Split the problem by actor, time, interface, constraint, or failure mode.
+- Replace proxy metric with underlying goal.
+- Split by actor, time, interface, constraint, failure mode.
 - Map state transitions and feedback loops.
-- Ask what would remain true if the surface details changed.
-- Ask what the current frame makes impossible to see.
+- What remain true if surface details changed?
+- What current frame make impossible to see?
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
-- treating the user's nouns as the only valid categories
-- describing parts without describing relations
-- accepting a proxy metric as the real goal
-- ignoring time, sequence, incentives, or hidden state
-- building a model too complex to use
-- staying abstract and never returning to the user's task
+- treating user's nouns as only valid categories
+- describing parts without relations
+- accepting proxy as real goal
+- ignoring time, sequence, incentives, hidden state
+- model too complex to use
+- staying abstract, never returning to task
 
 ## Done when
 
-The useful frame, hard constraints, and important assumptions are clear enough for the next todo.
+Useful frame, hard constraints, important assumptions clear enough for next todo.
 
-Carry forward only the frame that should guide the answer and any constraint or assumption that would change it.
+Carry forward: frame that guides answer + any constraint/assumption that would change it.

@@ -2,48 +2,48 @@
 
 ## Core move
 
-Check load-bearing claims. If needed evidence is missing and can be obtained, obtain it. If it cannot be obtained, mark the uncertainty.
+Check load-bearing claims. If evidence missing and obtainable, obtain it. If not obtainable, mark uncertainty.
 
-Self-critique is not proof. Repeatedly rereading the same unsupported answer is weak verification.
+Self-critique not proof. Rereading same unsupported answer = weak verification.
 
-## Choose the right check
+## Choose right check
 
-- Factual claim: source, quote, date, or authoritative reference.
+- Factual claim: source, quote, date, authoritative reference.
 - Current claim: current source or tool.
-- Calculation: recompute, inspect units, use a calculator when available.
-- Code: run tests, type checks, linting, or minimal examples when possible.
-- Citation: confirm the source supports the specific sentence.
-- Reasoning: test implications, edge cases, counterexamples, and contradictions.
+- Calculation: recompute, check units, use calculator when available.
+- Code: run tests, type checks, linting, minimal examples when possible.
+- Citation: confirm source supports specific sentence.
+- Reasoning: test implications, edge cases, counterexamples, contradictions.
 - Constraint satisfaction: check each hard constraint directly.
 - Generated artifact: check against stated criteria and medium.
 
-## Evidence gathering as subroutine
+## Evidence gathering
 
-Gather evidence only when it can change the answer, confidence, scope, risk, or next action.
+Gather only when it can change answer, confidence, scope, risk, or next action.
 
 Ask:
 
-- What claim would I be making if I answered now?
-- Which part is unsupported?
-- What is the cheapest evidence that reduces the largest uncertainty?
-- Is the source, test, log, or example relevant to the specific claim?
+- What claim would I make if answering now?
+- Which part unsupported?
+- Cheapest evidence that reduces largest uncertainty?
+- Is source/test/log relevant to specific claim?
 
-If verifying a claim requires observing external reality (current data, specific documentation, or combing through many sources), delegate to a `research` subagent.
+If verifying needs external reality (current data, docs, many sources), delegate to research subagent.
 
-## Failure checks
+## Fail checks
 
 Watch for:
 
-- checking only easy claims while leaving the central claim unsupported
-- trusting a title, snippet, or citation without checking support
-- correcting a correct answer because a critique prompt implies an error
-- treating fluency, length, or detail as evidence
-- searching when the problem is conceptual and evidence is already available
-- refusing or hedging when a direct check is available
+- checking easy claims while central claim unsupported
+- trusting title/snippet without checking support
+- correcting correct answer because critique implies error
+- treating fluency/length/detail as evidence
+- searching when problem is conceptual and evidence already available
+- refusing when direct check available
 - over-pruning unusual but correct answers
 
 ## Done when
 
-The load-bearing claims are verified, revised, or labeled with visible uncertainty.
+Load-bearing claims verified, revised, or labeled with visible uncertainty.
 
-Carry forward only verified claims, important unverified claims, evidence that changed the answer, and uncertainty that should be visible.
+Carry forward: verified claims, important unverified claims, evidence that changed answer, uncertainty that should be visible.
